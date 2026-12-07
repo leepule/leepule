@@ -1,6 +1,6 @@
 <!-- 顶部动态波浪 -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi,%20I'm%20leepule%20👋&fontSize=42&fontAlignY=35&animation=twinkling&desc=Frontend%20Developer%20|%20Vue%203%20%26%20Rust/WASM%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=180&section=header&text=Hi,%20I'm%20leepule%20👋&fontSize=42&fontAlignY=35&animation=twinkling&desc=Frontend%20Developer%20|%20Vue%203%20%2B%20Rust/WASM%20Enthusiast&descAlignY=58&descSize=16" width="100%" />
 </p>
 
 <!-- 动态打字机 -->
@@ -46,17 +46,17 @@
 
 <p align="center">
   <a href="https://github.com/leepule/vue-canvas-sheet">
-    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=leepule&repo=vue-canvas-sheet&theme=tokyonight&hide_border=true" alt="vue-canvas-sheet" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=leepule&repo=vue-canvas-sheet&theme=tokyonight&hide_border=true" alt="vue-canvas-sheet" />
   </a>
   <a href="https://github.com/leepule/monaco-editor-nls-adapter">
-    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=leepule&repo=monaco-editor-nls-adapter&theme=tokyonight&hide_border=true" alt="monaco-editor-nls-adapter" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=leepule&repo=monaco-editor-nls-adapter&theme=tokyonight&hide_border=true" alt="monaco-editor-nls-adapter" />
   </a>
   <br/>
   <a href="https://github.com/leepule/leaf-island-uniapp">
-    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=leepule&repo=leaf-island-uniapp&theme=tokyonight&hide_border=true" alt="leaf-island-uniapp" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=leepule&repo=leaf-island-uniapp&theme=tokyonight&hide_border=true" alt="leaf-island-uniapp" />
   </a>
   <a href="https://github.com/leepule/antigravity-zh-patch">
-    <img width="48%" src="https://github-readme-stats-eight-theta.vercel.app/api/pin/?username=leepule&repo=antigravity-zh-patch&theme=tokyonight&hide_border=true" alt="antigravity-zh-patch" />
+    <img width="48%" src="https://github-stats-extended.vercel.app/api/pin/?username=leepule&repo=antigravity-zh-patch&theme=tokyonight&hide_border=true" alt="antigravity-zh-patch" />
   </a>
 </p>
 
@@ -65,8 +65,8 @@
 ### 📊 GitHub Stats
 
 <p align="center">
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api?username=leepule&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
-  <img height="180em" src="https://github-readme-stats-eight-theta.vercel.app/api/top-langs/?username=leepule&hide_border=true&cache_seconds=1800&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api?username=leepule&show_icons=true&include_all_commits=true&count_private=true&hide_border=true&theme=tokyonight" alt="GitHub Stats" />
+  <img height="180em" src="https://github-stats-extended.vercel.app/api/top-langs/?username=leepule&hide_border=true&cache_seconds=1800&layout=compact&langs_count=8&theme=tokyonight" alt="Top Languages" />
 </p>
 
 <p align="center">
@@ -78,7 +78,7 @@
 ### 📈 Contribution Activity
 
 <p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=leepule&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
+  <img src="https://github-readme-activity-graph.ashutosh-dwivedi0710.workers.dev/graph?username=leepule&theme=tokyo-night&hide_border=true&area=true" width="95%" alt="Contribution Graph" />
 </p>
 
 <!-- 贪吃蛇动画（自动适配 GitHub 深色/浅色模式，需配合 .github/workflows/snake.yml） -->
