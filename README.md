@@ -60,6 +60,21 @@
   </a>
 </p>
 
+<p align="center">
+  <a href="https://www.npmjs.com/package/vue-canvas-sheet">
+    <img src="https://img.shields.io/npm/v/vue-canvas-sheet?label=vue-canvas-sheet&style=flat-square&color=0ea5e9&logo=npm" alt="vue-canvas-sheet npm version" />
+  </a>
+  <a href="https://www.npmjs.com/package/vue-canvas-sheet">
+    <img src="https://img.shields.io/npm/dm/vue-canvas-sheet?label=downloads&style=flat-square&color=10b981" alt="vue-canvas-sheet npm downloads" />
+  </a>
+  <a href="https://www.npmjs.com/package/monaco-editor-nls-adapter">
+    <img src="https://img.shields.io/npm/v/monaco-editor-nls-adapter?label=monaco-editor-nls-adapter&style=flat-square&color=6366f1&logo=npm" alt="monaco-editor-nls-adapter npm version" />
+  </a>
+  <a href="https://www.npmjs.com/package/monaco-editor-nls-adapter">
+    <img src="https://img.shields.io/npm/dm/monaco-editor-nls-adapter?label=downloads&style=flat-square&color=10b981" alt="monaco-editor-nls-adapter npm downloads" />
+  </a>
+</p>
+
 ---
 
 ### 📊 GitHub Stats
